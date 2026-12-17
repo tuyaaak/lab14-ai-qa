@@ -1,0 +1,4 @@
+Python 3.10.12
+pytest 9.2.0
+v22.24.0
+Version 1.62.1
