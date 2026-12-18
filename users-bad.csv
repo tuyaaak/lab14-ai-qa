@@ -1,0 +1,10 @@
+name,email,age,country,role
+Bold,bold@example.com,25,Mongolia,admin
+Saraa,saraa@example.com,30,Mongolia,user
+Dorj,dorj@example.com,200,Mongolia,user
+Naran,naran.example.com,28,Mongolia,user
+Temuulen,davaa@example.com,35,Korea,editor
+Oyun,davaa@example.com,41,Japan,user
+Anu,anu@example.com,abc,Mongolia,user
+Bat,bat@example.com,22,,admin
+Zaya,zaya@example.com,-5,Mongolia,user

@@ -13,7 +13,8 @@ Playwright тест `page.locator('#loginBtn').click()` нь шинэчилсэ�
 (ямар шалтгаанаар найдвартай эсвэл тогтворгүй вэ) тайлбарла. Хамгийн сайн нэг
 локаторыг сонго.
 
-[<!DOCTYPE html>
+```
+<!DOCTYPE html>
 <html lang="mn">
 <head><meta charset="utf-8"><title>Нэвтрэх — v2 (шинэчилсэн дизайн)</title></head>
 <body>
@@ -27,6 +28,7 @@ Playwright тест `page.locator('#loginBtn').click()` нь шинэчилсэ�
   </main>
 </body>
 </html>]
+```
 
 ## AI-ийн хариулт (түүхий, засаагүй)
 
