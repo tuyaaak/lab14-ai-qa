@@ -1,0 +1,34 @@
+============================= test session starts ==============================
+platform linux -- Python 3.10.12, pytest-9.2.0, pluggy-1.7.0 -- /home/tuyaaak/projects/lab14-ai-qa/venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/tuyaaak/projects/lab14-ai-qa
+configfile: pyproject.toml
+collecting ... collected 25 items
+
+tests_ai/test_validators.py::TestIsValidEmail::test_valid_standard_email PASSED [  4%]
+tests_ai/test_validators.py::TestIsValidEmail::test_valid_short_domain_b_co PASSED [  8%]
+tests_ai/test_validators.py::TestIsValidEmail::test_valid_email_with_subdomain PASSED [ 12%]
+tests_ai/test_validators.py::TestIsValidEmail::test_valid_email_with_dots_in_local_part PASSED [ 16%]
+tests_ai/test_validators.py::TestIsValidEmail::test_missing_at_symbol_returns_false PASSED [ 20%]
+tests_ai/test_validators.py::TestIsValidEmail::test_multiple_at_symbols_returns_false PASSED [ 24%]
+tests_ai/test_validators.py::TestIsValidEmail::test_two_separate_at_symbols_returns_false PASSED [ 28%]
+tests_ai/test_validators.py::TestIsValidEmail::test_no_dot_in_domain_returns_false PASSED [ 32%]
+tests_ai/test_validators.py::TestIsValidEmail::test_dot_only_before_at_not_in_domain_returns_false PASSED [ 36%]
+tests_ai/test_validators.py::TestIsValidEmail::test_empty_local_part_returns_false PASSED [ 40%]
+tests_ai/test_validators.py::TestIsValidEmail::test_blocked_test_com_domain_returns_false PASSED [ 44%]
+tests_ai/test_validators.py::TestIsValidEmail::test_blocked_test_com_subdomain_or_case PASSED [ 48%]
+tests_ai/test_validators.py::TestIsValidEmail::test_empty_string_returns_false PASSED [ 52%]
+tests_ai/test_validators.py::TestIsValidEmail::test_only_at_and_dot_returns_false PASSED [ 56%]
+tests_ai/test_validators.py::TestPasswordStrength::test_empty_password_is_weak PASSED [ 60%]
+tests_ai/test_validators.py::TestPasswordStrength::test_length_7_with_letters_and_digits_is_weak PASSED [ 64%]
+tests_ai/test_validators.py::TestPasswordStrength::test_length_7_only_letters_is_weak PASSED [ 68%]
+tests_ai/test_validators.py::TestPasswordStrength::test_length_8_only_letters_is_medium PASSED [ 72%]
+tests_ai/test_validators.py::TestPasswordStrength::test_length_8_only_digits_is_medium PASSED [ 76%]
+tests_ai/test_validators.py::TestPasswordStrength::test_length_10_only_symbols_is_medium PASSED [ 80%]
+tests_ai/test_validators.py::TestPasswordStrength::test_length_8_letters_and_symbols_no_digit_is_medium PASSED [ 84%]
+tests_ai/test_validators.py::TestPasswordStrength::test_length_8_digits_and_symbols_no_letter_is_medium PASSED [ 88%]
+tests_ai/test_validators.py::TestPasswordStrength::test_length_8_with_one_digit_and_letters_is_strong PASSED [ 92%]
+tests_ai/test_validators.py::TestPasswordStrength::test_length_8_with_one_letter_and_digits_is_strong PASSED [ 96%]
+tests_ai/test_validators.py::TestPasswordStrength::test_length_12_mixed_chars_is_strong PASSED [100%]
+
+============================== 25 passed in 0.05s ==============================
