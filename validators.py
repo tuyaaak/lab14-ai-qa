@@ -18,14 +18,17 @@
 AI-гаар тест бичүүлээд аль нь буруугаа олох нь таны ажил.
 """
 
-
 def is_valid_email(email):
-    if "@" not in email:
+    if email.count("@") != 1:          # дүрэм 1: '@' яг нэг
         return False
-    if email.endswith("@test.com"):
+    local, domain = email.split("@")
+    if local == "":                    # дүрэм 3: өмнөх хэсэг хоосон биш
+        return False
+    if "." not in domain:              # дүрэм 2: домэйнд дор хаяж нэг '.'
+        return False
+    if domain.lower() == "test.com":   # дүрэм 4: test.com хориглох
         return False
     return True
-
 
 def password_strength(pw):
     if len(pw) < 8:
